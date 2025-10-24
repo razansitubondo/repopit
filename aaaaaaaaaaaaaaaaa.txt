@@ -1,0 +1,14 @@
+perintah untuk aplikasi git  
+{buat akun git}
+git config --global user.name "namasendiri"
+git config --global user.email "emailsendiri"
+git config --list
+hapus credensial windows
+
+git clone[add file di git]
+
+git add .
+git commit -m "server jdango test"
+git push origin main
+
+git log
